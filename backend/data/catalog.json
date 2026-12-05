@@ -1,0 +1,926 @@
+{
+ "organizers": [
+  {
+   "name": "Himalayan Trails Co.",
+   "email": "himalayan-trails-co@seed.invalid"
+  },
+  {
+   "name": "Coastline Escapes",
+   "email": "coastline-escapes@seed.invalid"
+  },
+  {
+   "name": "Globetrotter Holidays",
+   "email": "globetrotter-holidays@seed.invalid"
+  }
+ ],
+ "destinations": [
+  {
+   "key": "goa",
+   "name": "Goa",
+   "country": "India",
+   "category": "Beach",
+   "perDay": 4500,
+   "best": "Nov–Feb",
+   "rating": 4.7,
+   "desc": "Sun-soaked beaches, Portuguese-era lanes and a legendary food and music scene.",
+   "attractions": [
+    "Baga & Anjuna Beaches",
+    "Fort Aguada",
+    "Old Goa Churches"
+   ],
+   "activities": [
+    "Water sports",
+    "Spice plantation tour",
+    "Sunset cruise on the Mandovi"
+   ],
+   "tips": [
+    "Book beach shacks early in December",
+    "Rent a scooter for flexible travel"
+   ],
+   "domestic": true,
+   "featured": true
+  },
+  {
+   "key": "jaipur",
+   "name": "Jaipur",
+   "country": "India",
+   "category": "Heritage",
+   "perDay": 4000,
+   "best": "Oct–Mar",
+   "rating": 4.6,
+   "desc": "The Pink City of forts, palaces and bustling bazaars.",
+   "attractions": [
+    "Amber Fort",
+    "City Palace",
+    "Hawa Mahal"
+   ],
+   "activities": [
+    "Fort light show",
+    "Block-printing workshop",
+    "Bazaar food crawl"
+   ],
+   "tips": [
+    "Start fort visits early to beat the heat",
+    "Bargain politely in Johari Bazaar"
+   ],
+   "domestic": true,
+   "featured": false
+  },
+  {
+   "key": "manali",
+   "name": "Manali",
+   "country": "India",
+   "category": "Adventure",
+   "perDay": 3800,
+   "best": "Mar–Jun, Dec–Feb",
+   "rating": 4.5,
+   "desc": "Himalayan valley town for snow, treks and café culture.",
+   "attractions": [
+    "Solang Valley",
+    "Hadimba Temple",
+    "Old Manali"
+   ],
+   "activities": [
+    "Paragliding",
+    "Snow activities",
+    "River rafting"
+   ],
+   "tips": [
+    "Carry warm layers all year",
+    "Check current permit rules for high passes"
+   ],
+   "domestic": true,
+   "featured": false
+  },
+  {
+   "key": "kerala",
+   "name": "Kerala Backwaters",
+   "country": "India",
+   "category": "Nature",
+   "perDay": 5200,
+   "best": "Sep–Mar",
+   "rating": 4.8,
+   "desc": "Palm-fringed canals, houseboats and misty tea hills.",
+   "attractions": [
+    "Alleppey Backwaters",
+    "Munnar Tea Gardens",
+    "Kumarakom Bird Sanctuary"
+   ],
+   "activities": [
+    "Houseboat stay",
+    "Ayurvedic massage",
+    "Tea estate trek"
+   ],
+   "tips": [
+    "Choose a houseboat with an AC bedroom",
+    "Try a traditional sadya lunch"
+   ],
+   "domestic": true,
+   "featured": true
+  },
+  {
+   "key": "rishikesh",
+   "name": "Rishikesh",
+   "country": "India",
+   "category": "Adventure",
+   "perDay": 3000,
+   "best": "Sep–Nov, Feb–May",
+   "rating": 4.5,
+   "desc": "Yoga capital on the Ganga with white-water rafting.",
+   "attractions": [
+    "Laxman Jhula",
+    "Triveni Ghat Aarti",
+    "Neelkanth Mahadev"
+   ],
+   "activities": [
+    "White-water rafting",
+    "Yoga & meditation class",
+    "Cliff jumping"
+   ],
+   "tips": [
+    "Rafting is closed in monsoon",
+    "Dress modestly near temples"
+   ],
+   "domestic": true,
+   "featured": false
+  },
+  {
+   "key": "varanasi",
+   "name": "Varanasi",
+   "country": "India",
+   "category": "Spiritual",
+   "perDay": 2800,
+   "best": "Oct–Mar",
+   "rating": 4.4,
+   "desc": "One of the oldest living cities, alive with rituals on the ghats.",
+   "attractions": [
+    "Dashashwamedh Ghat",
+    "Kashi Vishwanath Temple",
+    "Sarnath"
+   ],
+   "activities": [
+    "Ganga Aarti",
+    "Sunrise boat ride",
+    "Banarasi food walk"
+   ],
+   "tips": [
+    "Carry small change for rituals",
+    "Wear comfortable footwear for narrow lanes"
+   ],
+   "domestic": true,
+   "featured": false
+  },
+  {
+   "key": "ladakh",
+   "name": "Leh–Ladakh",
+   "country": "India",
+   "category": "Adventure",
+   "perDay": 6000,
+   "best": "Jun–Sep",
+   "rating": 4.9,
+   "desc": "High-altitude desert, turquoise lakes and ancient monasteries.",
+   "attractions": [
+    "Pangong Lake",
+    "Nubra Valley",
+    "Leh Palace"
+   ],
+   "activities": [
+    "Road trip through high passes",
+    "Monastery visits",
+    "Camel ride in Hunder"
+   ],
+   "tips": [
+    "Rest 2 days in Leh to acclimatise",
+    "Carry cash and offline maps"
+   ],
+   "domestic": true,
+   "featured": true
+  },
+  {
+   "key": "udaipur",
+   "name": "Udaipur",
+   "country": "India",
+   "category": "Romance",
+   "perDay": 5500,
+   "best": "Oct–Mar",
+   "rating": 4.7,
+   "desc": "City of Lakes with palaces mirrored in still water.",
+   "attractions": [
+    "City Palace",
+    "Lake Pichola",
+    "Sajjangarh Monsoon Palace"
+   ],
+   "activities": [
+    "Sunset boat ride",
+    "Cooking class",
+    "Folk dance evening"
+   ],
+   "tips": [
+    "Book lake-view rooms in advance",
+    "Visit Saheliyon-ki-Bari in the morning"
+   ],
+   "domestic": true,
+   "featured": false
+  },
+  {
+   "key": "andaman",
+   "name": "Andaman Islands",
+   "country": "India",
+   "category": "Beach",
+   "perDay": 6500,
+   "best": "Oct–May",
+   "rating": 4.7,
+   "desc": "Clear water, coral reefs and quiet white-sand beaches.",
+   "attractions": [
+    "Radhanagar Beach",
+    "Cellular Jail",
+    "Elephant Beach"
+   ],
+   "activities": [
+    "Scuba diving",
+    "Snorkelling",
+    "Glass-bottom boat ride"
+   ],
+   "tips": [
+    "Book ferries in advance",
+    "Carry some cash; ATMs are limited"
+   ],
+   "domestic": true,
+   "featured": false
+  },
+  {
+   "key": "bali",
+   "name": "Bali",
+   "country": "Indonesia",
+   "category": "Beach",
+   "perDay": 9000,
+   "best": "Apr–Oct",
+   "rating": 4.8,
+   "desc": "Island of temples, rice terraces and surf.",
+   "attractions": [
+    "Ubud Monkey Forest",
+    "Tanah Lot",
+    "Tegallalang Rice Terraces"
+   ],
+   "activities": [
+    "Surf lesson",
+    "Temple tour",
+    "Spa & wellness day"
+   ],
+   "tips": [
+    "Carry small cash for temples",
+    "Hire a driver for day trips"
+   ],
+   "domestic": false,
+   "featured": true
+  },
+  {
+   "key": "bangkok",
+   "name": "Bangkok",
+   "country": "Thailand",
+   "category": "City",
+   "perDay": 7000,
+   "best": "Nov–Feb",
+   "rating": 4.5,
+   "desc": "Glittering temples, river life and street food at every corner.",
+   "attractions": [
+    "Grand Palace",
+    "Wat Arun",
+    "Chatuchak Market"
+   ],
+   "activities": [
+    "Chao Phraya dinner cruise",
+    "Street food tour",
+    "Muay Thai show"
+   ],
+   "tips": [
+    "Use the BTS Skytrain to skip traffic",
+    "Cover shoulders and knees at temples"
+   ],
+   "domestic": false,
+   "featured": false
+  },
+  {
+   "key": "dubai",
+   "name": "Dubai",
+   "country": "UAE",
+   "category": "City",
+   "perDay": 14000,
+   "best": "Nov–Mar",
+   "rating": 4.6,
+   "desc": "Futuristic skyline, desert dunes and world-class shopping.",
+   "attractions": [
+    "Burj Khalifa",
+    "Palm Jumeirah",
+    "Dubai Mall & Fountain"
+   ],
+   "activities": [
+    "Desert safari",
+    "Dhow cruise",
+    "Theme parks"
+   ],
+   "tips": [
+    "Summer is very hot; plan indoor days",
+    "Use the metro for easy city travel"
+   ],
+   "domestic": false,
+   "featured": false
+  },
+  {
+   "key": "singapore",
+   "name": "Singapore",
+   "country": "Singapore",
+   "category": "City",
+   "perDay": 13000,
+   "best": "Feb–Apr",
+   "rating": 4.7,
+   "desc": "Spotless, green and endlessly delicious.",
+   "attractions": [
+    "Gardens by the Bay",
+    "Marina Bay Sands",
+    "Sentosa"
+   ],
+   "activities": [
+    "Night Safari",
+    "Hawker centre food trail",
+    "Universal Studios"
+   ],
+   "tips": [
+    "Get an EZ-Link card for transit",
+    "Carry a light umbrella"
+   ],
+   "domestic": false,
+   "featured": false
+  },
+  {
+   "key": "paris",
+   "name": "Paris",
+   "country": "France",
+   "category": "Romance",
+   "perDay": 20000,
+   "best": "Apr–Jun, Sep–Oct",
+   "rating": 4.7,
+   "desc": "Art, cafés and boulevards in the city of light.",
+   "attractions": [
+    "Eiffel Tower",
+    "Louvre Museum",
+    "Montmartre"
+   ],
+   "activities": [
+    "Seine cruise",
+    "Patisserie class",
+    "Day trip to Versailles"
+   ],
+   "tips": [
+    "Pre-book museum slots",
+    "Learn a few French greetings"
+   ],
+   "domestic": false,
+   "featured": false
+  },
+  {
+   "key": "santorini",
+   "name": "Santorini",
+   "country": "Greece",
+   "category": "Romance",
+   "perDay": 22000,
+   "best": "May–Oct",
+   "rating": 4.8,
+   "desc": "Whitewashed cliffs and sunsets over the caldera.",
+   "attractions": [
+    "Oia Sunset Point",
+    "Fira",
+    "Red Beach"
+   ],
+   "activities": [
+    "Caldera boat tour",
+    "Wine tasting",
+    "Sunset dinner"
+   ],
+   "tips": [
+    "Book sunset dinners early",
+    "Wear shoes with grip on stone steps"
+   ],
+   "domestic": false,
+   "featured": false
+  },
+  {
+   "key": "kyoto",
+   "name": "Kyoto",
+   "country": "Japan",
+   "category": "Culture",
+   "perDay": 18000,
+   "best": "Mar–May, Oct–Nov",
+   "rating": 4.9,
+   "desc": "Temples, tea houses and lantern-lit lanes.",
+   "attractions": [
+    "Fushimi Inari Shrine",
+    "Kinkaku-ji",
+    "Arashiyama Bamboo Grove"
+   ],
+   "activities": [
+    "Tea ceremony",
+    "Kimono walk",
+    "Geisha district stroll"
+   ],
+   "tips": [
+    "Visit shrines at sunrise",
+    "Get an IC card for buses and trains"
+   ],
+   "domestic": false,
+   "featured": true
+  },
+  {
+   "key": "maldives",
+   "name": "Maldives",
+   "country": "Maldives",
+   "category": "Beach",
+   "perDay": 30000,
+   "best": "Nov–Apr",
+   "rating": 4.9,
+   "desc": "Overwater villas and house reefs in turquoise lagoons.",
+   "attractions": [
+    "Male Atoll",
+    "Ari Atoll",
+    "Maafushi Local Island"
+   ],
+   "activities": [
+    "Snorkelling with reef fish",
+    "Sandbank picnic",
+    "Overwater villa dining"
+   ],
+   "tips": [
+    "Compare resort and local-island stays",
+    "Pack reef-safe sunscreen"
+   ],
+   "domestic": false,
+   "featured": true
+  },
+  {
+   "key": "interlaken",
+   "name": "Interlaken",
+   "country": "Switzerland",
+   "category": "Nature",
+   "perDay": 26000,
+   "best": "Jun–Sep, Dec–Mar",
+   "rating": 4.8,
+   "desc": "Alpine lakes and peaks between two glittering lakes.",
+   "attractions": [
+    "Jungfraujoch",
+    "Lake Brienz",
+    "Harder Kulm"
+   ],
+   "activities": [
+    "Paragliding",
+    "Scenic train ride",
+    "Lake cruise"
+   ],
+   "tips": [
+    "Consider a Swiss Travel Pass",
+    "Check mountain weather before booking"
+   ],
+   "domestic": false,
+   "featured": false
+  },
+  {
+   "key": "rome",
+   "name": "Rome",
+   "country": "Italy",
+   "category": "Heritage",
+   "perDay": 19000,
+   "best": "Apr–Jun, Sep–Oct",
+   "rating": 4.6,
+   "desc": "Ancient ruins, piazzas and unforgettable pasta.",
+   "attractions": [
+    "Colosseum",
+    "Vatican Museums",
+    "Trevi Fountain"
+   ],
+   "activities": [
+    "Pasta-making class",
+    "Vespa tour",
+    "Evening gelato walk"
+   ],
+   "tips": [
+    "Book Colosseum tickets online",
+    "Carry a refillable bottle for fountains"
+   ],
+   "domestic": false,
+   "featured": false
+  },
+  {
+   "key": "istanbul",
+   "name": "Istanbul",
+   "country": "Turkey",
+   "category": "Culture",
+   "perDay": 12000,
+   "best": "Apr–May, Sep–Nov",
+   "rating": 4.6,
+   "desc": "Where two continents meet over mosques, bazaars and the Bosphorus.",
+   "attractions": [
+    "Hagia Sophia",
+    "Grand Bazaar",
+    "Bosphorus"
+   ],
+   "activities": [
+    "Bosphorus cruise",
+    "Turkish bath (hamam)",
+    "Cooking class"
+   ],
+   "tips": [
+    "Use the Istanbulkart for transit",
+    "Dress modestly in mosques"
+   ],
+   "domestic": false,
+   "featured": false
+  }
+ ],
+ "packages": [
+  {
+   "title": "Goa Beach Escape",
+   "destKey": "goa",
+   "days": 4,
+   "price": 18500,
+   "types": [
+    "Beach",
+    "Weekend",
+    "Family"
+   ],
+   "seats": 14,
+   "baseRating": 4.6,
+   "includes": [
+    "Accommodation",
+    "Daily breakfast",
+    "Airport / station transfers",
+    "Guided sightseeing",
+    "All taxes"
+   ],
+   "excludes": [
+    "Flights / train tickets",
+    "Lunch & dinner",
+    "Personal expenses",
+    "Travel insurance"
+   ],
+   "organizer": "Coastline Escapes"
+  },
+  {
+   "title": "Royal Rajasthan Heritage Trail",
+   "destKey": "jaipur",
+   "days": 5,
+   "price": 24999,
+   "types": [
+    "Cultural",
+    "Family"
+   ],
+   "seats": 16,
+   "baseRating": 4.5,
+   "includes": [
+    "Accommodation",
+    "Daily breakfast",
+    "Airport / station transfers",
+    "Guided sightseeing",
+    "All taxes"
+   ],
+   "excludes": [
+    "Flights / train tickets",
+    "Lunch & dinner",
+    "Personal expenses",
+    "Travel insurance"
+   ],
+   "organizer": "Globetrotter Holidays"
+  },
+  {
+   "title": "Manali Snow Adventure",
+   "destKey": "manali",
+   "days": 5,
+   "price": 21500,
+   "types": [
+    "Adventure"
+   ],
+   "seats": 12,
+   "baseRating": 4.5,
+   "includes": [
+    "Accommodation",
+    "Daily breakfast",
+    "Airport / station transfers",
+    "Guided sightseeing",
+    "All taxes"
+   ],
+   "excludes": [
+    "Flights / train tickets",
+    "Lunch & dinner",
+    "Personal expenses",
+    "Travel insurance"
+   ],
+   "organizer": "Himalayan Trails Co."
+  },
+  {
+   "title": "Kerala Backwater Honeymoon",
+   "destKey": "kerala",
+   "days": 6,
+   "price": 32000,
+   "types": [
+    "Honeymoon",
+    "Family"
+   ],
+   "seats": 10,
+   "baseRating": 4.8,
+   "includes": [
+    "Accommodation",
+    "Daily breakfast",
+    "Airport / station transfers",
+    "Guided sightseeing",
+    "All taxes"
+   ],
+   "excludes": [
+    "Flights / train tickets",
+    "Lunch & dinner",
+    "Personal expenses",
+    "Travel insurance"
+   ],
+   "organizer": "Coastline Escapes"
+  },
+  {
+   "title": "Rishikesh Rafting & Yoga Weekend",
+   "destKey": "rishikesh",
+   "days": 3,
+   "price": 9999,
+   "types": [
+    "Adventure",
+    "Weekend"
+   ],
+   "seats": 20,
+   "baseRating": 4.4,
+   "includes": [
+    "Accommodation",
+    "Daily breakfast",
+    "Airport / station transfers",
+    "Guided sightseeing",
+    "All taxes"
+   ],
+   "excludes": [
+    "Flights / train tickets",
+    "Lunch & dinner",
+    "Personal expenses",
+    "Travel insurance"
+   ],
+   "organizer": "Himalayan Trails Co."
+  },
+  {
+   "title": "Spiritual Varanasi Weekend",
+   "destKey": "varanasi",
+   "days": 3,
+   "price": 11500,
+   "types": [
+    "Weekend",
+    "Cultural"
+   ],
+   "seats": 18,
+   "baseRating": 4.3,
+   "includes": [
+    "Accommodation",
+    "Daily breakfast",
+    "Airport / station transfers",
+    "Guided sightseeing",
+    "All taxes"
+   ],
+   "excludes": [
+    "Flights / train tickets",
+    "Lunch & dinner",
+    "Personal expenses",
+    "Travel insurance"
+   ],
+   "organizer": "Globetrotter Holidays"
+  },
+  {
+   "title": "Ladakh Road Trip",
+   "destKey": "ladakh",
+   "days": 8,
+   "price": 48000,
+   "types": [
+    "Adventure"
+   ],
+   "seats": 10,
+   "baseRating": 4.9,
+   "includes": [
+    "Accommodation",
+    "Daily breakfast",
+    "Airport / station transfers",
+    "Guided sightseeing",
+    "All taxes"
+   ],
+   "excludes": [
+    "Flights / train tickets",
+    "Lunch & dinner",
+    "Personal expenses",
+    "Travel insurance"
+   ],
+   "organizer": "Himalayan Trails Co."
+  },
+  {
+   "title": "Udaipur Lakeside Romance",
+   "destKey": "udaipur",
+   "days": 4,
+   "price": 27500,
+   "types": [
+    "Honeymoon"
+   ],
+   "seats": 8,
+   "baseRating": 4.7,
+   "includes": [
+    "Accommodation",
+    "Daily breakfast",
+    "Airport / station transfers",
+    "Guided sightseeing",
+    "All taxes"
+   ],
+   "excludes": [
+    "Flights / train tickets",
+    "Lunch & dinner",
+    "Personal expenses",
+    "Travel insurance"
+   ],
+   "organizer": "Globetrotter Holidays"
+  },
+  {
+   "title": "Andaman Island Retreat",
+   "destKey": "andaman",
+   "days": 6,
+   "price": 38000,
+   "types": [
+    "Beach",
+    "Honeymoon",
+    "Family"
+   ],
+   "seats": 12,
+   "baseRating": 4.7,
+   "includes": [
+    "Accommodation",
+    "Daily breakfast",
+    "Airport / station transfers",
+    "Guided sightseeing",
+    "All taxes"
+   ],
+   "excludes": [
+    "Flights / train tickets",
+    "Lunch & dinner",
+    "Personal expenses",
+    "Travel insurance"
+   ],
+   "organizer": "Coastline Escapes"
+  },
+  {
+   "title": "Bali Wellness & Beaches",
+   "destKey": "bali",
+   "days": 6,
+   "price": 62000,
+   "types": [
+    "Honeymoon",
+    "Beach"
+   ],
+   "seats": 12,
+   "baseRating": 4.8,
+   "includes": [
+    "Accommodation",
+    "Daily breakfast",
+    "Airport / station transfers",
+    "Guided sightseeing",
+    "All taxes"
+   ],
+   "excludes": [
+    "Flights / train tickets",
+    "Lunch & dinner",
+    "Personal expenses",
+    "Travel insurance"
+   ],
+   "organizer": "Globetrotter Holidays"
+  },
+  {
+   "title": "Bangkok & Pattaya Fun Break",
+   "destKey": "bangkok",
+   "days": 5,
+   "price": 45000,
+   "types": [
+    "Family"
+   ],
+   "seats": 16,
+   "baseRating": 4.4,
+   "includes": [
+    "Accommodation",
+    "Daily breakfast",
+    "Airport / station transfers",
+    "Guided sightseeing",
+    "All taxes"
+   ],
+   "excludes": [
+    "Flights / train tickets",
+    "Lunch & dinner",
+    "Personal expenses",
+    "Travel insurance"
+   ],
+   "organizer": "Globetrotter Holidays"
+  },
+  {
+   "title": "Dubai Family Holiday",
+   "destKey": "dubai",
+   "days": 5,
+   "price": 72000,
+   "types": [
+    "Family"
+   ],
+   "seats": 14,
+   "baseRating": 4.6,
+   "includes": [
+    "Accommodation",
+    "Daily breakfast",
+    "Airport / station transfers",
+    "Guided sightseeing",
+    "All taxes"
+   ],
+   "excludes": [
+    "Flights / train tickets",
+    "Lunch & dinner",
+    "Personal expenses",
+    "Travel insurance"
+   ],
+   "organizer": "Globetrotter Holidays"
+  },
+  {
+   "title": "Singapore Weekend Break",
+   "destKey": "singapore",
+   "days": 3,
+   "price": 55000,
+   "types": [
+    "Weekend",
+    "Family"
+   ],
+   "seats": 14,
+   "baseRating": 4.7,
+   "includes": [
+    "Accommodation",
+    "Daily breakfast",
+    "Airport / station transfers",
+    "Guided sightseeing",
+    "All taxes"
+   ],
+   "excludes": [
+    "Flights / train tickets",
+    "Lunch & dinner",
+    "Personal expenses",
+    "Travel insurance"
+   ],
+   "organizer": "Globetrotter Holidays"
+  },
+  {
+   "title": "Santorini Honeymoon",
+   "destKey": "santorini",
+   "days": 7,
+   "price": 145000,
+   "types": [
+    "Honeymoon"
+   ],
+   "seats": 8,
+   "baseRating": 4.8,
+   "includes": [
+    "Accommodation",
+    "Daily breakfast",
+    "Airport / station transfers",
+    "Guided sightseeing",
+    "All taxes"
+   ],
+   "excludes": [
+    "Flights / train tickets",
+    "Lunch & dinner",
+    "Personal expenses",
+    "Travel insurance"
+   ],
+   "organizer": "Globetrotter Holidays"
+  },
+  {
+   "title": "Swiss Alps Adventure",
+   "destKey": "interlaken",
+   "days": 8,
+   "price": 185000,
+   "types": [
+    "Adventure",
+    "Honeymoon"
+   ],
+   "seats": 8,
+   "baseRating": 4.8,
+   "includes": [
+    "Accommodation",
+    "Daily breakfast",
+    "Airport / station transfers",
+    "Guided sightseeing",
+    "All taxes"
+   ],
+   "excludes": [
+    "Flights / train tickets",
+    "Lunch & dinner",
+    "Personal expenses",
+    "Travel insurance"
+   ],
+   "organizer": "Globetrotter Holidays"
+  }
+ ]
+}

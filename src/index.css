@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-ivory text-navy font-sans antialiased; }
+  h1, h2, h3 { @apply font-display; }
+  html { scroll-behavior: smooth; }
+}
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-brand disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-primary { @apply btn bg-brand text-white hover:bg-brand-dark; }
+  .btn-dark { @apply btn bg-navy text-white hover:bg-navy-700; }
+  .btn-outline { @apply btn border border-navy/20 text-navy hover:bg-sand; }
+  .btn-danger { @apply btn bg-red-600 text-white hover:bg-red-700; }
+  .btn-sm { @apply px-3 py-1.5 text-xs; }
+  .input { @apply w-full rounded-xl border border-navy/15 bg-white px-3.5 py-2.5 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20; }
+  .card { @apply rounded-2xl bg-white border border-navy/10 shadow-sm; }
+  .container-x { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .chip { @apply rounded-full border border-navy/15 bg-white px-3.5 py-1.5 text-sm font-medium transition hover:border-brand; }
+  .chip-on { @apply border-brand bg-brand text-white hover:border-brand; }
+}
